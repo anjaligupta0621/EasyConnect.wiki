@@ -88,5 +88,18 @@ getJobs:
 * Returns all Jobs of a particular User.
 * Return Jobs as given below:
 ```yaml
-
+{
+   "JobID":2,
+   "Role_Name":"Senior Engineer",
+   "Role_Type":"SDE",
+   "Type":"On-site",
+   "Location":"USA",
+   "Start_Date":"0001-01-01T00:00:00Z",
+   "Posted_Date":"0001-01-01T00:00:00Z",
+   "Responsibilities":"Testing job number 2",
+   "Salary_Start":"120000",
+   "Salary_End":"180000",
+   "Active":"True",
+   "RecruiterID":1
+}
 ```
