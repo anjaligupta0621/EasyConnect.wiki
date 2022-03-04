@@ -25,7 +25,7 @@ Send a request to check whether the server is running or not.
 {
     "Email" : "richagupta@ufl.edu",
     "Password" : "12345678"
-}
+}```yaml
 
 
 
