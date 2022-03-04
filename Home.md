@@ -27,6 +27,7 @@ Send a request to check whether the server is running or not.
     "Email" : "richagupta@ufl.edu",
     "Password" : "12345678"
 }
+```
 * Response will be a JSON with the Recruiter Details
 ```yaml
 URL Params
