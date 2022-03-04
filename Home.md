@@ -41,3 +41,31 @@ Json Parameter
     "Password" : "12345678"
 }
 ```
+
+#### POST /SignUp
+* Send a request to Add the User. If the user present in the Database then returns otherwise add the User in Database.
+* Requested URL is http://localhost:8081/login 
+* Example here with JSON Parameters which we need to pass in body: 
+```yaml
+Request URL: http://localhost:8081/signUp
+Request Method: POST
+Status Code: 200 OK
+Remote Address: [::1]:8081
+Referrer Policy: strict-origin-when-cross-origin
+signup:
+{
+   "Name": "Richa Gupta",
+   "Email" : "richagupta@ufl.edu",
+   "Password" : "12345678",
+   "Organization" : "UF",
+   "Website" : "",
+   "Contact" : ""
+ }
+```
+* Returns the recruiter Details In response.
+```yaml
+{
+    "Email" : "123456@ufl.edu",
+    "Password" : "12345678"
+}
+```
