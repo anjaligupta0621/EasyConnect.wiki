@@ -21,11 +21,30 @@ Send a request to check whether the server is running or not.
 #### POST /Login
 * Send a request to authenticate the User. If the user present in the Database then it login successful.
 * Example here with Parameters: 
-            Login:
             {
-             "Email" : "richagupta@ufl.edu",
-             "Password" : "12345678"
-            }
+    "name" : "Book",
+    "description" : "Shakespeare Othello",
+    "price"  : 1000,
+    "ratings" : 8,
+    "category" : "romance",
+    "stock" :  5,
+    "images" :[ {
+        "public_id" : "shkp020",
+        "url" : "url://to//book"
+    }],
+    "reviews" : [
+        {
+            "name" : "user1",
+            "rating" : 5,
+            "comment" : "amazing book"
+        },
+        {
+            "name" : "user2",
+            "rating" : 4,
+            "comment" : "good read"
+        }
+    ]
+}
 
 
 
