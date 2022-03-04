@@ -35,3 +35,9 @@ Json Parameter
 }
 ```
 * Returns the recruiter Details In response.
+```yaml
+{
+    "Email" : "123456@ufl.edu",
+    "Password" : "12345678"
+}
+```
