@@ -28,12 +28,10 @@ Request Method: POST
 Status Code: 200 OK
 Remote Address: [::1]:8081
 Referrer Policy: strict-origin-when-cross-origin
-
+Json Parameter
 {
     "Email" : "123456@ufl.edu",
     "Password" : "12345678"
 }
 ```
-* Response will be recruiter Details.
-```yaml
-
+* Returns the recruiter Details In response.
