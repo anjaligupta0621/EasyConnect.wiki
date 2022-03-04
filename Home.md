@@ -103,3 +103,34 @@ getJobs:
    "RecruiterID":1
 }
 ```
+#### POST /postJob
+* Send a request to add the Job Posted by recruiter.
+* Requested URL is http://localhost:8081/postJob 
+* Example with JSON Parameters which we need to pass in body: 
+```yaml
+Request URL: http://localhost:8081/postJob
+Request Method: POST
+Status Code: 200 OK
+Remote Address: [::1]:8081
+Referrer Policy: strict-origin-when-cross-origin
+getAllJobs Json sample Parameter Demo:
+postJob:
+{
+    "Role_Name" : "Senior Engineer",
+    "Role_Type" : "SDE",
+    "Type" : "On-site",
+    "Location" : "USA",
+    "Start_Date" : "11/04/22",
+    "Posted_Date" : "01/08/22",
+    "Responsibilities" : "Testing job number 2",
+    "Salary_Start" : "120000",
+    "Salary_End" : "180000",
+    "Active" : "True",
+    "RecruiterID" : 1
+ }
+```
+* Return List of Jobs as shown below:
+```yaml
+
+```
+
