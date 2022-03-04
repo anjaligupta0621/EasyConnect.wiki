@@ -45,7 +45,7 @@ Json Parameter
 #### POST /SignUp
 * Send a request to Add the User. If the user present in the Database then returns otherwise add the User in Database.
 * Requested URL is http://localhost:8081/signup 
-* Example here with JSON Parameters which we need to pass in body: 
+* Example with JSON Parameters which we need to pass in body: 
 ```yaml
 Request URL: http://localhost:8081/signUp
 Request Method: POST
@@ -67,4 +67,26 @@ Sign Up Json sample Parameter Demo:
 {
 "Response": "User Added Successfully"
 }
+```
+
+#### POST /getJobById
+* Send a request to get the list of jobs posted by a recruiter.
+* Requested URL is http://localhost:8081/getJobById 
+* Example with JSON Parameters which we need to pass in body: 
+```yaml
+Request URL: http://localhost:8081/getJobById
+Request Method: POST
+Status Code: 200 OK
+Remote Address: [::1]:8081
+Referrer Policy: strict-origin-when-cross-origin
+getAllJobs Json sample Parameter Demo:
+getJobs:
+{
+    "Recruiter_ID" : 1
+}
+```
+* Returns all Jobs of a particular User.
+* Return Jobs as given below:
+```yaml
+
 ```
