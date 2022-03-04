@@ -86,7 +86,7 @@ getJobs:
 }
 ```
 * Returns all Jobs of a particular User.
-* Return Jobs as given below:
+* Return List of Jobs as shown below:
 ```yaml
 {
    "JobID":2,
