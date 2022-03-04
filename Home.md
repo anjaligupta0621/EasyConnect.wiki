@@ -23,19 +23,17 @@ Send a request to check whether the server is running or not.
 * Requested URL is http://localhost:8081/login 
 * Example here with JSON Parameters which we need to pass in body: 
 ```yaml
+Request URL: http://localhost:8081/login
+Request Method: POST
+Status Code: 200 OK
+Remote Address: [::1]:8081
+Referrer Policy: strict-origin-when-cross-origin
+
 {
-    "Email" : "richagupta@ufl.edu",
+    "Email" : "123456@ufl.edu",
     "Password" : "12345678"
 }
 ```
-* Response will be a JSON with the Recruiter Details
+* Response will be recruiter Details.
 ```yaml
-URL Params
-None
-Data Params
-None
-Headers
-Content-Type: application/json
-Success Response:
-Code: 200
-Content:
+
