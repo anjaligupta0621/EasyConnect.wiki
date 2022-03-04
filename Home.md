@@ -11,7 +11,7 @@ The exposed endpoints are -
 * /check
 * /login
 * /signup
-* //getJobById
+* /getJobById
 * /postJob
 
 #### /check
@@ -128,8 +128,8 @@ postJob:
     "RecruiterID" : 1
  }
 ```
-* Return List of Jobs as shown below:
+* Return A String shown below:
 ```yaml
-
+    "New Job Successfully Added"
 ```
 
