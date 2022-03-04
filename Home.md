@@ -21,7 +21,8 @@ Send a request to check whether the server is running or not.
 #### POST /Login
 * Send a request to authenticate the User. If the user present in the Database then it login successful.
 * Example here with Parameters: 
-   ```Login:
+  ```yaml 
+Login:
 
 {
     "Email" : "richagupta@ufl.edu",
