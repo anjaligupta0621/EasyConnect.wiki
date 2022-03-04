@@ -8,5 +8,15 @@ In order to successfully authenticate the request you must provide the token to 
 
 ### Api End Points
 Queries begin with the same root Url for all the request. Currently using the http client for the request.
- The exposed endpoints are -
+The exposed endpoints are -
+* /check
+* /login
+* /signup
+* //getJobById
+* /postJob
+
+
+
+
+
 
