@@ -14,6 +14,7 @@ The exposed endpoints are -
 * /signup
 * //getJobById
 * /postJob
+#### /check
 
 
 
