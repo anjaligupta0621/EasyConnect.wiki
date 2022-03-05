@@ -6,7 +6,7 @@
 * A database named "RecruiterDetails" was created using SqlLite.
 * A schema named "Recruiters" was created in this database.
 ```yaml
-type Recruiter struct {
+type Recruiters struct {
         ID           uint   
         Name         string
         Email        string 
@@ -19,7 +19,7 @@ type Recruiter struct {
 ```
 * Second Schema named "Jobs" was created in the database.
 ```yaml
-type Job struct {
+type Jobs struct {
         JobID            uint   
         Role_Name        string 
         Role_Type        string 
