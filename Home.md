@@ -7,30 +7,30 @@
 * A schema named "Recruiters" was created in this database.
 ```yaml
 type Recruiter struct {
-	ID           uint   "primary_key; AUTO_ Increment "
-	Name         string "Not null "
-	Email        string "unique; Not null "
-	Password     string "Not null "
+	ID           uint   
+	Name         string
+	Email        string 
+	Password     string 
 	Organization string
 	Website      string
-	Contact      string "unique; Not null "
-	Jobs         []Job  "foreignKey:JobID"
+	Contact      string 
+	Jobs         []Job  
 }
 ```
 * Second Schema named "Jobs" was created in the database.
 ```yaml
 type Job struct {
-	JobID            uint   "primary_key; AUTO_ Increment"
-	Role_Name        string "Not null"
-	Role_Type        string "Not null"
+        JobID            uint   
+        Role_Name        string 
+	Role_Type        string 
 	Type             string
 	Location         string
 	Start_Date       string
 	Posted_Date      string
-	Responsibilities string "Not null"
+	Responsibilities string 
 	Salary_Start     string
 	Salary_End       string
-	Active           string "Not null"
+	Active           string 
 	RecruiterID      uint
 }
 ```
