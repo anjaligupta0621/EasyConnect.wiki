@@ -7,14 +7,14 @@
 * A schema named "Recruiters" was created in this database.
 ```yaml
 type Recruiter struct {
-	ID           uint   
-	Name         string
-	Email        string 
-	Password     string 
-	Organization string
-	Website      string
-	Contact      string 
-	Jobs         []Job  
+        ID           uint   
+        Name         string
+        Email        string 
+        Password     string 
+        Organization string
+        Website      string
+        Contact      string 
+        Jobs         []Job  
 }
 ```
 * Second Schema named "Jobs" was created in the database.
@@ -22,16 +22,16 @@ type Recruiter struct {
 type Job struct {
         JobID            uint   
         Role_Name        string 
-	Role_Type        string 
-	Type             string
-	Location         string
-	Start_Date       string
-	Posted_Date      string
-	Responsibilities string 
-	Salary_Start     string
-	Salary_End       string
-	Active           string 
-	RecruiterID      uint
+        Role_Type        string 
+        Type             string
+         Location         string
+        Start_Date       string
+        Posted_Date      string
+        Responsibilities string 
+        Salary_Start     string
+        Salary_End       string
+        Active           string 
+        RecruiterID      uint
 }
 ```
 
