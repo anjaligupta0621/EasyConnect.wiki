@@ -224,8 +224,9 @@ Created the Unit test cases to check the robustness of our API.
 * Recruiter add the jobs and jobs displayed on recruiter dashboard.
 ## Mobile view
 All User Interface pages are scree size responsive. Attaching the various screenshots to validate this.
+* Home Page Screenshot
 <img width="400" alt="Screen Shot 2022-03-04 at 9 40 22 PM" src="https://user-images.githubusercontent.com/16004962/156864862-82259b64-1b01-4e2d-829e-617c8192a3ef.png">
-* ScreenShot 2
+* Post Job Screenshot
 <img width="394" alt="Screen Shot 2022-03-04 at 9 38 33 PM" src="https://user-images.githubusercontent.com/16004962/156864876-3582ba64-e1bf-458a-831f-6ac584d584d5.png">
 
 
