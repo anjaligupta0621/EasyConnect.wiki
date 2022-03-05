@@ -215,4 +215,14 @@ Created the Unit test cases to check the robustness of our API.
 * A Modal will popUp when the recruiter as a user will click on signIn button on Home Page. If the recruiter is not already registered than he can click on signUp button in that Modal. Recruiter can fill their details and submit.User will be registered.
 ## Login User
 * A Interface is created where Recruiter will add their credentials for Login and he can logOut after completing their work.
-##
+## PostJobDescription
+* A recruiter can click on the postJob Description where he need to login first and then he redirect to dashboard.
+* A recruiter Job Posting dashboard where all the jobs posted by the recruiter will display. He can make changes to the job Posting.
+## Post Job
+* A layout is created where the recruiter post their jobs.
+* Recruiter need to add the organization and job description details in the layout.
+* Recruiter add the jobs and jobs displayed on recruiter dashboard.
+## Mobile view
+All User Interface pages are scree size responsive. Attaching the various screenshots to validate this.
+## Cypress Testing
+To check the workflow of project and end to end Integration, we used the automated testing framework Cypress to validate our work.
