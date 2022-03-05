@@ -1,6 +1,4 @@
 # Backend Documentation
-* Database Schema
-* API Documentation
 
 ## Database Schema
 * A database named "RecruiterDetails" was created using SqlLite.
