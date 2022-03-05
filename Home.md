@@ -234,7 +234,14 @@ All User Interface pages are scree size responsive. Attaching the various screen
 ## Cypress Testing
 To check the workflow of project and end to end Integration, we used the automated testing framework Cypress to validate our work.
 
-### Testing Login
-### Testing SignOut
+### Testing Lo
+<img width="1436" alt="Screen Shot 2022-03-04 at 9 52 32 PM" src="https://user-images.githubusercontent.com/16004962/156865125-893fb795-f792-4f38-8df5-7d1306d93c56.png">
+gin
+
 ### Testing SignUp
+<img width="1417" alt="Screen Shot 2022-03-04 at 9 55 04 PM" src="https://user-images.githubusercontent.com/16004962/156865136-ac91e42f-a79a-4eb8-8ba9-d5e7b3f373cc.png">
+
+
 ### Testing PostJob
+<img width="1414" alt="Screen Shot 2022-03-04 at 9 53 13 PM" src="https://user-images.githubusercontent.com/16004962/156865145-1c6893ab-c0e4-4716-8c02-f8231d0920f8.png">
+
