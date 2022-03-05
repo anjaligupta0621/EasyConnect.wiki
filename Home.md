@@ -49,7 +49,7 @@ The exposed endpoints are -
 #### /check
 Send a request to check whether the server is running or not.
 
-#### POST /Login
+#### **POST /Login**
 * Send a request to authenticate the User. If the user present in the Database then it login successful.
 * Requested URL is http://localhost:8081/login 
 * Example here with JSON Parameters which we need to pass in body: 
