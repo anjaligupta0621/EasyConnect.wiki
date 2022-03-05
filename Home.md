@@ -249,7 +249,11 @@ To check the workflow of project and end to end Integration, we used the automat
 <img width="1414" alt="Screen Shot 2022-03-04 at 9 53 13 PM" src="https://user-images.githubusercontent.com/16004962/156865145-1c6893ab-c0e4-4716-8c02-f8231d0920f8.png">
 
 ### Testing Using Cypress
+Created the 4 cypress test cases where we are checking user Login, User Logout, Show Jobs and Add Jobs. All Test cases passing correctly. Attaching the screenshot below.
+
 <img width="1290" alt="Screen Shot 2022-03-04 at 10 03 01 PM" src="https://user-images.githubusercontent.com/16004962/156865345-b1487ce9-3317-46d6-84bc-12b60b4cb0b9.png">
+
+
 
 
 
