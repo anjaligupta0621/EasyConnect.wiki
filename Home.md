@@ -223,7 +223,13 @@ Created the Unit test cases to check the robustness of our API.
 * Recruiter need to add the organization and job description details in the layout.
 * Recruiter add the jobs and jobs displayed on recruiter dashboard.
 ## Mobile view
-All User Interface pages are scree size responsive. Attaching the various screenshots to validate this.
+All User Interface pages are scree size responsive. Attaching the various screensho
+<img width="400" alt="Screen Shot 2022-03-04 at 9 40 22 PM" src="https://user-images.githubus
+<img width="394" alt="Screen Shot 2022-03-04 at 9 38 33 PM" src="https://user-images.githubusercontent.com/16004962/156864805-fd94d2a1-593b-44ea-b8a5-768b7a23e24a.png">
+ercontent.com/16004962/156864802-801bd84d-1452-435a-8ce5-5da6ce3c56ed.png">
+
+ts to validate this.
+
 ## Cypress Testing
 To check the workflow of project and end to end Integration, we used the automated testing framework Cypress to validate our work.
 
