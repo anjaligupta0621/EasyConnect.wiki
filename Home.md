@@ -164,4 +164,8 @@ postJob:
 ```yaml
     "New Job Successfully Added"
 ```
-
+## API Development
+* We developed all the Rest APi's for login, signUp, postJob, getJobs using the golang.
+* Display the jobs on postJob dashboard was done on the basis of the jobs posted by recruiter.
+* All of the development was done VS code and the server was hosted using mux router and the APIs were configured on this.
+* All the Api's were tested using the PostMan tool and Interface were tested using the unit testcases.
