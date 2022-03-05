@@ -7,18 +7,33 @@
 * A schema named "Recruiters" was created in this database.
 ```yaml
 type Recruiter struct {
-	ID           uint   `gorm:"primary_key; AUTO_ Increment "`
-	Name         string `gorm:"Not null "`
-	Email        string `gorm:"unique; Not null "`
-	Password     string `gorm:"Not null "`
+	ID           uint   "primary_key; AUTO_ Increment "
+	Name         string "Not null "
+	Email        string "unique; Not null "
+	Password     string "Not null "
 	Organization string
 	Website      string
-	Contact      string `gorm:"unique; Not null "`
-	Jobs         []Job  `gorm:"foreignKey:JobID;constraint:OnUpdate:CASCADE,OnDelete:RESTRICT;"`
+	Contact      string "unique; Not null "
+	Jobs         []Job  "foreignKey:JobID"
 }
 ```
-* Collection named user was created in this database.
-* Schema 
+* Second Schema named "Jobs" was created in the database.
+```yaml
+type Job struct {
+	JobID            uint   "primary_key; AUTO_ Increment"
+	Role_Name        string "Not null"
+	Role_Type        string "Not null"
+	Type             string
+	Location         string
+	Start_Date       string
+	Posted_Date      string
+	Responsibilities string "Not null"
+	Salary_Start     string
+	Salary_End       string
+	Active           string "Not null"
+	RecruiterID      uint
+}
+```
 
 ## Api Documentation
 ### Api Authentication
