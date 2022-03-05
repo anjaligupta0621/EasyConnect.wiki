@@ -1,5 +1,24 @@
 # Backend Documentation
+* Database Schema
 * API Documentation
+
+## Database Schema
+* A database named "RecruiterDetails" was created using SqlLite.
+* A schema named "Recruiters" was created in this database.
+```yaml
+type Recruiter struct {
+	ID           uint   `gorm:"primary_key; AUTO_ Increment "`
+	Name         string `gorm:"Not null "`
+	Email        string `gorm:"unique; Not null "`
+	Password     string `gorm:"Not null "`
+	Organization string
+	Website      string
+	Contact      string `gorm:"unique; Not null "`
+	Jobs         []Job  `gorm:"foreignKey:JobID;constraint:OnUpdate:CASCADE,OnDelete:RESTRICT;"`
+}
+```
+* Collection named user was created in this database.
+* Schema 
 
 ## Api Documentation
 ### Api Authentication
