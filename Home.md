@@ -169,3 +169,12 @@ postJob:
 * Display the jobs on postJob dashboard was done on the basis of the jobs posted by recruiter.
 * The server was hosted using mux router and the APIs were configured on this.
 * All the Api's were tested using the PostMan tool and Interface were tested using the Gounit test cases.
+
+## API Testing
+### Testing /login
+
+### Testing /signup
+
+### Testing /postJob
+
+### Testing /getJobById
