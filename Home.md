@@ -536,10 +536,9 @@ To check the workflow of project and end to end Integration, we used the automat
 
 <img width="1282" alt="Screen Shot 2022-04-01 at 9 43 47 PM" src="https://user-images.githubusercontent.com/16004962/161360752-d2c3b6a1-5eb6-42b8-b9e1-ced8f9465f0e.png">
 
-###Testing Apply Jobs Module
+### Testing Apply Jobs Module
+
 <img width="1285" alt="Screen Shot 2022-04-01 at 10 24 43 PM" src="https://user-images.githubusercontent.com/16004962/161362126-ea0c4f29-a450-40fe-8642-766635ba0a8c.png">
-
-
 
 ## Setup and Install
   * FrontEnd: Install NodeJS, React Router DOM 
