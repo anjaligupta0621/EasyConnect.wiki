@@ -74,11 +74,11 @@ type Candidateprofile struct {
 	Skills    pq.StringArray 
 	Interests pq.StringArray 
 }
-## Candidate Mapping Objects
+
 ```
 * Three structs named "College","Project", and "ProfessionalExperience" were created to handle Candidate profile mappings.
 ```yaml
-```
+
 type College struct {
 	College       string
 	Fromyear      string
