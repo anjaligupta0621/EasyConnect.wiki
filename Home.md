@@ -92,10 +92,10 @@ type Project struct {
 	ProjectDescription string
 }
 type ProfessionalExperience struct {
-	Company               string
-	Position              string
-	Duration              string
-	ExperienceDescription string
+       Company               string
+       Position              string
+       Duration              string
+       ExperienceDescription string
 }
 
 ## Data Transfer Objects
