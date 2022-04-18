@@ -60,19 +60,19 @@ type Candidates_Jobs struct {
 * Fifth Schema named "Candidate_profiles" was created in the database for Candidate profile.
 ```yaml
 type Candidateprofile struct {
-	Firstname string 
-	Lastname  string 
-	Email     string 
-	Phone     string 
-	Github    string 
-	Linkedin  string 
-	Facebook  string 
-	Instagram string 
-	Education []College
-	Project []Project
-	Professionalexperience []ProfessionalExperience
-	Skills    pq.StringArray 
-	Interests pq.StringArray 
+        Firstname string 
+        Lastname  string 
+        Email     string 
+        Phone     string 
+        Github    string 
+        Linkedin  string 
+        Facebook  string 
+        Instagram string 
+        Education []College
+        Project []Project
+        Professionalexperience []ProfessionalExperience
+        Skills    pq.StringArray 
+        Interests pq.StringArray 
 }
 
 ```
@@ -80,16 +80,16 @@ type Candidateprofile struct {
 ```yaml
 
 type College struct {
-	College       string
-	Fromyear      string
-	Toyear        string
-	Qualification string
-	Description   string
+        College       string
+        Fromyear      string
+        Toyear        string
+        Qualification string
+        Description   string
 }
 type Project struct {
-	Title              string
-	Link               string
-	ProjectDescription string
+        Title              string
+        Link               string
+        ProjectDescription string
 }
 type ProfessionalExperience struct {
        Company               string
