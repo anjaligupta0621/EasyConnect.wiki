@@ -75,9 +75,9 @@ type Candidateprofile struct {
         Interests pq.StringArray 
 }
 
-```
-* Three structs named "College","Project", and "ProfessionalExperience" were created to handle Candidate profile mappings.
-```yaml
+
+## Three structs named "College","Project", and "ProfessionalExperience" were created to handle Candidate profile mappings.
+
 
 type College struct {
         College       string
