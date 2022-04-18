@@ -430,7 +430,7 @@ Request Method: POST
 Status Code: 200 OK
 Remote Address: [::1]:8081
 Referrer Policy: strict-origin-when-cross-origin
-Sign Up Json sample Parameter Demo:
+Recruiter Details Json sample Parameter Demo:
 {  
 "token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJFbWFpbCI6IkZIRXVQY1FrOTBOWHBlQkBlYXN5LWNvbm5lY3QuY29tIiwiZXhwIjoxNjUwMzU0NTYwfQ.Q10kXPdU8WONbom6eKOcu5E2ojRBs-Rih0lbeJnV7kM",
 "username":"rec1gupta@ufl.edu"
@@ -451,6 +451,138 @@ Sign Up Json sample Parameter Demo:
     }
 }
 ```
+#### POST /updateCandidateProfile
+* Send a request to update current Candidate's Profile. After Successful update in the Database, returns the Candidate Profile.
+* Requested URL is http://localhost:8081/updateCandidateProfile
+* Example with JSON Parameters which we need to pass in the body: 
+```yaml
+Request URL: http://localhost:8081/updateCandidateProfile
+Request Method: POST
+Status Code: 200 OK
+Remote Address: [::1]:8081
+Referrer Policy: strict-origin-when-cross-origin
+Update Candidate Profile Json sample Parameter Demo:
+{
+   "Firstname":"Gaurav",
+   "Lastname":"Pathak",
+   "Email":"shanky11@ufl.edu",
+   "Phone":"2223334446",
+   "Github":"github.com",
+   "Linkedin":"linkedin.com",
+   "Facebook":"facebook.com",
+   "Instagram":"instagram.com",
+   "Education":[
+      {
+         "College":"IITK",
+         "Fromyear":"1990",
+         "Toyear":"1994",
+         "Qualification":"Bachelors",
+         "Description":"BS"
+      },
+      {
+         "College":"IITK",
+         "Fromyear":"1990",
+         "Toyear":"1994",
+         "Qualification":"Bachelors",
+         "Description":"BS"
+      }
+   ],
+   "Project":[
+      {
+         "Title":"OSW",
+         "Link":"project.com/",
+         "ProjectDescription":"Some Idea!"
+      },
+      {
+         "Title":"OSW",
+         "Link":"project.com/",
+         "ProjectDescription":"Some Idea!"
+      }
+   ],
+   "Professionalexperience":[
+      {
+         "Company":"TCS.com",
+         "Position":"SDE-1",
+         "Duration":"4 Years",
+         "ExperienceDescription":"UI"
+      },
+      {
+         "Company":"TCS.com",
+         "Position":"SDE-1",
+         "Duration":"4 Years",
+         "ExperienceDescription":"UI"
+      }
+   ],
+   "Skills":[
+      "Golang"
+   ],
+   "Interests":[
+      "Travel"
+   ]
+}
+```
+* Returns the updated Candidate Profile Details.
+```yaml
+{
+   "Firstname":"Gaurav",
+   "Lastname":"Pathak",
+   "Email":"shanky11@ufl.edu",
+   "Phone":"2223334446",
+   "Github":"github.com",
+   "Linkedin":"linkedin.com",
+   "Facebook":"facebook.com",
+   "Instagram":"instagram.com",
+   "Education":[
+      {
+         "College":"IITK",
+         "Fromyear":"1990",
+         "Toyear":"1994",
+         "Qualification":"Bachelors",
+         "Description":"BS"
+      },
+      {
+         "College":"IITK",
+         "Fromyear":"1990",
+         "Toyear":"1994",
+         "Qualification":"Bachelors",
+         "Description":"BS"
+      }
+   ],
+   "Project":[
+      {
+         "Title":"OSW",
+         "Link":"project.com/",
+         "ProjectDescription":"Some Idea!"
+      },
+      {
+         "Title":"OSW",
+         "Link":"project.com/",
+         "ProjectDescription":"Some Idea!"
+      }
+   ],
+   "Professionalexperience":[
+      {
+         "Company":"TCS.com",
+         "Position":"SDE-1",
+         "Duration":"4 Years",
+         "ExperienceDescription":"UI"
+      },
+      {
+         "Company":"TCS.com",
+         "Position":"SDE-1",
+         "Duration":"4 Years",
+         "ExperienceDescription":"UI"
+      }
+   ],
+   "Skills":[
+      "Golang"
+   ],
+   "Interests":[
+      "Travel"
+   ]
+}
+```
+
 ## API Development
 * We developed all the Rest APi's for login, signUp, postJob, getJobs using the golang.
 * Display the jobs on postJob dashboard was done on the basis of the jobs posted by recruiter.
