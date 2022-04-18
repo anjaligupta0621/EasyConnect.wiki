@@ -436,7 +436,7 @@ Recruiter Details Json sample Parameter Demo:
 "username":"rec1gupta@ufl.edu"
  }
 ```
-* Returns the current Logged-IN recruiter Details.
+* Returns the current Logged-In recruiter Details.
 ```yaml
 {
     "Recruiter": {
@@ -582,7 +582,156 @@ Update Candidate Profile Json sample Parameter Demo:
    ]
 }
 ```
+#### POST /getAppliedJobs
+* Send a request to fetch Jobs Applied by Current Candidate, and then returns the an array of Job.
+* Requested URL is http://localhost:8081/getAppliedJobs 
+* Example with JSON Parameters which we need to pass in body: 
+```yaml
+Request URL: http://localhost:8081/getAppliedJobs
+Request Method: POST
+Status Code: 200 OK
+Remote Address: [::1]:8081
+Referrer Policy: strict-origin-when-cross-origin
+Applied Jobs Details Json sample Parameter Demo:
+{
+ “Email”:”FHEuPcQk90NXpeB@easy-connect.com”
+“Token”:”eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJFbWFpbCI6IkZIRXVQY1FrOTBOWHBlQkBlYXN5LWNvbm5lY3QuY29tIiwiZXhwIjoxNjUwMzU0NTYwfQ.Q10kXPdU8WONbom6eKOcu5E2ojRBs-Rih0lbeJnV7kM”
 
+}
+```
+* Returns the current Candidate's Applied Jobs.
+```yaml
+[
+   {
+      "JobID":9,
+      "Organization":"",
+      "Role_Name":"SDE II",
+      "Role_Type":"Software Development",
+      "Type":"Work from home",
+      "Location":"",
+      "Start_Date":"Later",
+      "Posted_Date":"4-17-2022",
+      "Responsibilities":"Neque porro quisquam est qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit..",
+      "Salary_Start":"30000",
+      "Salary_End":"70000",
+      "Active":"true",
+      "RecruiterID":1,
+      "Candidates":null,
+      "CandidateCount":2
+   },
+   {
+      "JobID":8,
+      "Organization":"",
+      "Role_Name":"SDE II",
+      "Role_Type":"Software Development",
+      "Type":"Work from home",
+      "Location":"",
+      "Start_Date":"Later",
+      "Posted_Date":"4-17-2022",
+      "Responsibilities":"Neque porro quisquam est qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit..",
+      "Salary_Start":"30000",
+      "Salary_End":"70000",
+      "Active":"true",
+      "RecruiterID":1,
+      "Candidates":null,
+      "CandidateCount":2
+   },
+   {
+      "JobID":6,
+      "Organization":"",
+      "Role_Name":"SDE II",
+      "Role_Type":"Software Development",
+      "Type":"Work from home",
+      "Location":"",
+      "Start_Date":"Later",
+      "Posted_Date":"4-17-2022",
+      "Responsibilities":"Neque porro quisquam est qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit..",
+      "Salary_Start":"30000",
+      "Salary_End":"70000",
+      "Active":"true",
+      "RecruiterID":0,
+      "Candidates":null,
+      "CandidateCount":2
+   }
+]
+```
+#### POST /getCandidateProfile
+* Send a request to fetch current logged-in Candidate's Profile. If the Candidate is present in the Database then returns the Candidate Profile.
+* Requested URL is http://localhost:8081/getCandidateProfile
+* Example with JSON Parameters which we need to pass in body: 
+```yaml
+Request URL: http://localhost:8081/getCandidateProfile
+Request Method: POST
+Status Code: 200 OK
+Remote Address: [::1]:8081
+Referrer Policy: strict-origin-when-cross-origin
+Candidate Profile Request Json sample Parameter Demo:
+{  
+"token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJFbWFpbCI6ImdhdXJhdkBtYWlsLmNvbSIsImV4cCI6MTY1MDM1Njk1NH0.I5MsKRjdICVCbJno1RvVbTCaQpFma8SS4-HN2krYAew",
+"username":"shanky11@ufl.edu"
+ }
+```
+* Returns the current Logged-In Candidate's Profile.
+```yaml
+{
+   "Firstname":"Gaurav",
+   "Lastname":"Pathak",
+   "Email":"shanky11@ufl.edu",
+   "Phone":"2223334446",
+   "Github":"github.com",
+   "Linkedin":"linkedin.com",
+   "Facebook":"facebook.com",
+   "Instagram":"instagram.com",
+   "Education":[
+      {
+         "College":"IITK",
+         "Fromyear":"1990",
+         "Toyear":"1994",
+         "Qualification":"Bachelors",
+         "Description":"BS"
+      },
+      {
+         "College":"IITK",
+         "Fromyear":"1990",
+         "Toyear":"1994",
+         "Qualification":"Bachelors",
+         "Description":"BS"
+      }
+   ],
+   "Project":[
+      {
+         "Title":"OSW",
+         "Link":"project.com/",
+         "ProjectDescription":"Some Idea!"
+      },
+      {
+         "Title":"OSW",
+         "Link":"project.com/",
+         "ProjectDescription":"Some Idea!"
+      }
+   ],
+   "Professionalexperience":[
+      {
+         "Company":"TCS.com",
+         "Position":"SDE-1",
+         "Duration":"4 Years",
+         "ExperienceDescription":"UI"
+      },
+      {
+         "Company":"TCS.com",
+         "Position":"SDE-1",
+         "Duration":"4 Years",
+         "ExperienceDescription":"UI"
+      }
+   ],
+   "Skills":[
+      "Golang"
+   ],
+   "Interests":[
+      "Travel"
+   ]
+}
+```
 ## API Development
 * We developed all the Rest APi's for login, signUp, postJob, getJobs using the golang.
 * Display the jobs on postJob dashboard was done on the basis of the jobs posted by recruiter.
