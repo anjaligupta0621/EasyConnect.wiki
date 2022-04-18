@@ -141,6 +141,10 @@ The exposed endpoints are -
 * /candidateLogin
 * /getAllJobs
 * /applyForJob
+* /getCurrentRecruiter
+* /updateCandidateProfile
+* /getAppliedJobs
+* /getCandidateProfile
 
 #### /check
 Send a request to check whether the server is running or not.
@@ -416,7 +420,37 @@ getJobs:
 ```yaml
 "Applied to job"
 ```
-
+#### POST /getCurrentRecruiter
+* Send a request to fetch current logged-in recruiter. If the user is present in the Database then returns the Recruiter Details.
+* Requested URL is http://localhost:8081/getCurrentRecruiter 
+* Example with JSON Parameters which we need to pass in body: 
+```yaml
+Request URL: http://localhost:8081/getCurrentRecruiter
+Request Method: POST
+Status Code: 200 OK
+Remote Address: [::1]:8081
+Referrer Policy: strict-origin-when-cross-origin
+Sign Up Json sample Parameter Demo:
+{  
+"token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJFbWFpbCI6IkZIRXVQY1FrOTBOWHBlQkBlYXN5LWNvbm5lY3QuY29tIiwiZXhwIjoxNjUwMzU0NTYwfQ.Q10kXPdU8WONbom6eKOcu5E2ojRBs-Rih0lbeJnV7kM",
+"username":"rec1gupta@ufl.edu"
+ }
+```
+* Returns the current Logged-IN recruiter Details.
+```yaml
+{
+    "Recruiter": {
+        "ID": 1,
+        "Name": "Rec1 Gupta",
+        "Email": "rec1gupta@ufl.edu",
+        "Password": "$2a$14$T9CdeDqP6LdP0rUx8Yvh8.ryoEaZ6LaI0dHc3QjQ6yr8TG9SG0oTm",
+        "Organization": "UF",
+        "Website": "",
+        "Contact": "9999999991",
+        "Jobs": null
+    }
+}
+```
 ## API Development
 * We developed all the Rest APi's for login, signUp, postJob, getJobs using the golang.
 * Display the jobs on postJob dashboard was done on the basis of the jobs posted by recruiter.
