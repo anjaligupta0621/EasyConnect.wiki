@@ -50,13 +50,54 @@ type Candidate struct {
         JobsApplied     uint
 }
 ```
-* Fourth Schema named "Candidates_Jobs" was created automatically in the database due to many to many relationship between Candidate and Job.
+* Fourth Schema named "Candidates_Jobs" was created automatically in the database due to many-to-many relationships between Candidate and Job.
 ```yaml
 type Candidates_Jobs struct {
         UserID           uint   
         JobID            uint  
 }
 ```
+* Fifth Schema named "Candidate_profiles" was created in the database for Candidate profile.
+```yaml
+type Candidateprofile struct {
+	Firstname string 
+	Lastname  string 
+	Email     string 
+	Phone     string 
+	Github    string 
+	Linkedin  string 
+	Facebook  string 
+	Instagram string 
+	Education []College
+	Project []Project
+	Professionalexperience []ProfessionalExperience
+	Skills    pq.StringArray 
+	Interests pq.StringArray 
+}
+## Candidate Mapping Objects
+```
+* Three structs named "College","Project", and "ProfessionalExperience" were created to handle Candidate profile mappings.
+```yaml
+```
+type College struct {
+	College       string
+	Fromyear      string
+	Toyear        string
+	Qualification string
+	Description   string
+}
+type Project struct {
+	Title              string
+	Link               string
+	ProjectDescription string
+}
+type ProfessionalExperience struct {
+	Company               string
+	Position              string
+	Duration              string
+	ExperienceDescription string
+}
+
 ## Data Transfer Objects
 ### Token Manager
 * A struct named "TokenManager" was created to handle JWT authentication and provide response tokens for session management.
