@@ -944,10 +944,38 @@ Created the Unit test cases to check the robustness of our API.
  * Successful addtion of new candidate.
  * Unsuccessful addition of duplicate candidate. 
 
- ### /applyForJob Unit test cases
+### /applyForJob Unit test cases
  Created a file named "JobEndpoints_test.go" where we have a Unit test cases named "TestApplyForJob" which check two scenarios:
  * Validity of http request.
  * Successful Applying to jobs.
+### /getCandidatesByRecruiterId Unit test cases
+ Created a file named "JobEndpoints_test.go" where we have a Unit test cases named "TestGetCandidatesFromRecruiterID" which check two scenarios:
+ * Validity of http request.
+ * Successful Retrieval of Candidates By Recruiter Id.
+### /getCandidatesByJobId Unit test cases
+ Created a file named "JobEndpoints_test.go" where we have a Unit test cases named "TestGetCandidatesFromJobID" which check two scenarios:
+ * Validity of http request.
+ * Successful Retrieval of Candidates By Job Id.
+### /getCandidatesByRole Unit test cases
+ Created a file named "JobEndpoints_test.go" where we have a Unit test cases named "TestGetCandidatesFromRoleType" which check two scenarios:
+ * Validity of http request.
+ * Successful Retrieval of Candidates By Role.
+### /getCurrentRecruiter Unit test cases
+ Created a file named "endpoints_test.go" where we have a Unit test cases named "TestGetCurrentUser" which check two scenarios:
+ * Validity of http request.
+ * Successful Retrieval of Recruiter By Email/Id.
+### /updateCandidateProfile Unit test cases
+ Created a file named "CandidateEndpoints_test.go" where we have a Unit test cases named "TestCandidateProfileUpdate" which check two scenarios:
+ * Validity of http request.
+ * Successful Updation of Candidate Profile.
+### /getAppliedJob Unit test cases
+ Created a file named "JobEndpoints_test.go" where we have a Unit test cases named "TestGetAppliedJobs" which check two scenarios:
+ * Validity of http request.
+ * Successful Retrieval of Applied Jobs for a Candidate.
+### /getCandidateProfile Unit test cases
+ Created a file named "CandidateEndpoints_test.go" where we have a Unit test cases named "TestGetCandidateProfile" which check two scenarios:
+ * Validity of http request.
+ * Successful Retrieval of Candidate Profiles.
 
 # FrontEnd Documentation
 ## Technologies: ReactJS, CSS, HTML, Bootstrap
