@@ -141,6 +141,9 @@ The exposed endpoints are -
 * /candidateLogin
 * /getAllJobs
 * /applyForJob
+* /getCandidatesByRecruiterId
+* /getCandidatesByJobId
+* /getCandidatesByRole
 * /getCurrentRecruiter
 * /updateCandidateProfile
 * /getAppliedJobs
@@ -419,6 +422,92 @@ getJobs:
 * Returns string "Applied to job".
 ```yaml
 "Applied to job"
+```
+#### POST /getCandidatesByRecruiterId
+* Send a request to fetch list of Candidates who have applied job posted by a given recruiter.
+* Requested URL is http://localhost:8081/getCandidatesByRecruiterId 
+* Example with JSON Parameters which we need to pass in body: 
+```yaml
+Request URL: http://localhost:8081/getCandidatesByRecruiterId
+Request Method: POST
+Status Code: 200 OK
+Remote Address: [::1]:8081
+Referrer Policy: strict-origin-when-cross-origin
+Candidates By Recruiter Id Json sample Parameter Demo:
+{
+    "Recruiter_ID":2
+}
+```
+* Returns the recruiter Details and a token in a response which is stored locally to handle the session at the browser side.
+```yaml
+{
+   "UserID":1,
+   "Name":"Shanky Singh",
+   "Email":"shanky11@ufl.edu",
+   "Password":"$2a$14$sSo2rTV6yur4K4mTrUat3ehaOU.vgDgMhwwSzHLB5JetAXOPQfx3W",
+   "Username":"shanky11",
+   "Contact":"2223334443",
+   "Jobs":null,
+   "JobsApplied":8
+}
+```
+#### POST /getCandidatesByJobId
+* Send a request to fetch Candidates who have applied for a specific Job. If the user present in the Database then returns.
+* Requested URL is http://localhost:8081/getCandidatesByJobId 
+* Example with JSON Parameters which we need to pass in body: 
+```yaml
+Request URL: http://localhost:8081/getCandidatesByJobId
+Request Method: POST
+Status Code: 200 OK
+Remote Address: [::1]:8081
+Referrer Policy: strict-origin-when-cross-origin
+Candidates By Job ID Json sample Parameter Demo:
+{
+   "Job_ID":2
+}
+```
+* Returns the Candidate Details matching the requested Job ID.
+```yaml
+[{
+   "UserID":1,
+   "Name":"Shanky Singh",
+   "Email":"shanky11@ufl.edu",
+   "Password":"$2a$14$sSo2rTV6yur4K4mTrUat3ehaOU.vgDgMhwwSzHLB5JetAXOPQfx3W",
+   "Username":"shanky11",
+   "Contact":"2223334443",
+   "Jobs":null,
+   "JobsApplied":8
+}]
+```
+#### POST /getCandidatesByRole
+* Send a request to fetch Candidates who have applied for the job for a given role.
+* Requested URL is http://localhost:8081/getCandidatesByRole 
+* Example with JSON Parameters which we need to pass in body: 
+```yaml
+Request URL: http://localhost:8081/getCandidatesByRole
+Request Method: POST
+Status Code: 200 OK
+Remote Address: [::1]:8081
+Referrer Policy: strict-origin-when-cross-origin
+Candidates by Role Json sample Parameter Demo:
+{
+      "Role":"Software Development"
+}
+```
+* Returns an array of Candidates whose role matches the requested role.
+```yaml
+[
+  {
+    "UserID": 1,
+    "Name": "Shanky Singh",
+    "Email": "shanky11@ufl.edu",
+    "Password": "$2a$14$sSo2rTV6yur4K4mTrUat3ehaOU.vgDgMhwwSzHLB5JetAXOPQfx3W",
+    "Username": "shanky11",
+    "Contact": "2223334443",
+    "Jobs": null,
+    "JobsApplied": 8
+  }
+]
 ```
 #### POST /getCurrentRecruiter
 * Send a request to fetch current logged-in recruiter. If the user is present in the Database then returns the Recruiter Details.
@@ -732,6 +821,7 @@ Candidate Profile Request Json sample Parameter Demo:
    ]
 }
 ```
+
 ## API Development
 * We developed all the Rest APi's for login, signUp, postJob, getJobs using the golang.
 * Display the jobs on postJob dashboard was done on the basis of the jobs posted by recruiter.
