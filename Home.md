@@ -1013,7 +1013,7 @@ To check the workflow of project and end to end Integration, we used the automat
 ### Testing Apply Jobs Module
 
 <img width="1285" alt="Screen Shot 2022-04-01 at 10 24 43 PM" src="https://user-images.githubusercontent.com/16004962/161362126-ea0c4f29-a450-40fe-8642-766635ba0a8c.png">
-### Testing getCandidatesByRecruiterId
+
 
 ## Setup and Install
   * FrontEnd: Install NodeJS, React Router DOM 
