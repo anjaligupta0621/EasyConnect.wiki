@@ -874,31 +874,31 @@ Candidate Profile Request Json sample Parameter Demo:
 
 ### Testing /getCandidatesByRecruiterId
 
-<img width="1440" alt="Screen Shot 2022-04-01 at 10 17 51 PM" src="https://user-images.githubusercontent.com/94247770/161361901-b9a9b32c-0e24-467e-a0db-4079829b5c9b.png">
+<img width="1440" alt="SS" src="https://github.com/gau4x4/API-Test/blob/main/Images/recbyid.png?raw=true">
 
 ### Testing /getCandidatesByJobId
 
-<img width="1440" alt="Screen Shot 2022-04-01 at 10 17 51 PM" src="https://user-images.githubusercontent.com/94247770/161361901-b9a9b32c-0e24-467e-a0db-4079829b5c9b.png">
+<img width="1440" alt="SS" src="https://github.com/gau4x4/API-Test/blob/main/Images/candbyjobit.png?raw=true">
 
 ### Testing /getCandidatesByRole
 
-<img width="1440" alt="Screen Shot 2022-04-01 at 10 17 51 PM" src="https://user-images.githubusercontent.com/94247770/161361901-b9a9b32c-0e24-467e-a0db-4079829b5c9b.png">
+<img width="1440" alt="SS" src="https://github.com/gau4x4/API-Test/blob/main/Images/candbyrole.png?raw=true">
 
 ### Testing /getCurrentRecruiter
 
-<img width="1440" alt="Screen Shot 2022-04-01 at 10 17 51 PM" src="https://user-images.githubusercontent.com/94247770/161361901-b9a9b32c-0e24-467e-a0db-4079829b5c9b.png">
+<img width="1440" alt="SS" src="https://github.com/gau4x4/API-Test/blob/main/Images/currentrec.png?raw=true">
 
 ### Testing /updateCandidateProfile
 
-<img width="1440" alt="Screen Shot 2022-04-01 at 10 17 51 PM" src="https://user-images.githubusercontent.com/94247770/161361901-b9a9b32c-0e24-467e-a0db-4079829b5c9b.png">
+<img width="1440" alt="SS" src="https://github.com/gau4x4/API-Test/blob/main/Images/update-candidate.png?raw=true">
 
 ### Testing /getAppliedJobs
 
-<img width="1440" alt="Screen Shot 2022-04-01 at 10 17 51 PM" src="https://user-images.githubusercontent.com/94247770/161361901-b9a9b32c-0e24-467e-a0db-4079829b5c9b.png">
+<img width="1440" alt="SS" src="https://raw.githubusercontent.com/gau4x4/API-Test/main/Images/applied%20job.png">
 
 ### Testing /getCandidateProfile
 
-<img width="1440" alt="Screen Shot 2022-04-01 at 10 17 51 PM" src="https://user-images.githubusercontent.com/94247770/161361901-b9a9b32c-0e24-467e-a0db-4079829b5c9b.png">
+<img width="1440" alt="SS" src="https://github.com/gau4x4/API-Test/blob/main/Images/getprof.png?raw=true">
 
 
 
